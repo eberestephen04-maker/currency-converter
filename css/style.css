@@ -1,0 +1,30 @@
+body{
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #00f2ff;
+    display: flex;
+}
+
+.container{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 05px rgba(0, 0, 0, 0.2);
+}
+
+input, select, button{
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    font-size: 16px;
+}
+
+#convert-btn{
+    background: royalblue;
+    color: white;
+    cursor: pointer;
+    border: none;
+    border-radius: 15px;
+}
